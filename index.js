@@ -3,7 +3,7 @@ const colors = require('colors');
 const {config} = require("dotenv");
 const neo4j = require('neo4j-driver');
 
-require('dotenv').config();
+require('dotenv').config({ quiet: true });
 
 
 (async () => {
